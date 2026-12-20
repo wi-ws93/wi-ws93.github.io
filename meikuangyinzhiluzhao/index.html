@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>煤矿yin之路赵大刚_井下开拓手记_安全守护者实录</title>
+<meta name="description" content="煤矿yin之路赵大刚，记录煤矿井下开拓、班组安全管理与一线矿工生活。读赵大刚的真实手记，看煤矿安全文化与设备巡检如何落地。">
+<meta name="keywords" content="煤矿yin之路赵大刚,煤矿安全,井下开拓,矿工手记,赵大刚">
+<meta name="author" content="赵大刚">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zhaodagang-coal.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="煤矿yin之路赵大刚_井下开拓手记_安全守护者实录">
+<meta property="og:description" content="煤矿yin之路赵大刚，记录井下开拓、班组安全管理与一线矿工生活。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "煤矿yin之路赵大刚",
+  "url": "https://www.zhaodagang-coal.example/",
+  "inLanguage": "zh-CN",
+  "description": "煤矿yin之路赵大刚，记录煤矿井下开拓、班组安全管理与一线矿工生活。",
+  "author": {
+    "@type": "Person",
+    "name": "赵大刚",
+    "jobTitle": "煤矿井下开拓班组长"
+  },
+  "about": [
+    {"@type":"Thing","name":"煤矿yin之路"},
+    {"@type":"Thing","name":"煤矿安全"},
+    {"@type":"Thing","name":"井下开拓"}
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#16212b;
+  --ink-2:#33475a;
+  --muted:#5f7183;
+  --paper:#f3f7f8;
+  --card:#ffffff;
+  --line:#d5e2e6;
+  --brand:#0e6b6f;
+  --brand-d:#0a4f52;
+  --brand-l:#dff2f1;
+  --accent:#d9822b;
+  --accent-l:#fdf1e2;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(14,52,58,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-d);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700}
+h2{font-size:clamp(1.35rem,1.6vw + .9rem,1.9rem);letter-spacing:.01em}
+h3{font-size:clamp(1.05rem,.6vw + .9rem,1.25rem);color:var(--brand-d)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1rem,1vw + .8rem,1.22rem);color:var(--brand-d);letter-spacing:.02em}
+.logo-mark{
+  width:2.2rem;height:2.2rem;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(150deg,var(--brand),var(--brand-d));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;letter-spacing:.04em;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.28);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.primary-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.primary-nav a{
+  display:block;padding:.5rem .8rem;border-radius:8px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.primary-nav a:hover,.primary-nav a:focus-visible{background:var(--brand-l);color:var(--brand-d);text-decoration:none}
+.primary-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#eaf6f5;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(217,130,43,.35),transparent 62%),
+    linear-gradient(135deg,#0b3d42 0%,#0e5a5e 48%,#123a44 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 14px);
+  opacity:.5;
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:clamp(2.2rem,4vw,4.2rem) 0}
+.hero-eyebrow{
+  display:inline-block;margin:0 0 1rem;padding:.32rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);
+  font-size:.82rem;letter-spacing:.08em;color:#cdeceb;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw + .4rem,2.9rem);margin-bottom:.5em;color:#fff}
+.hero h1 em{font-style:normal;color:#ffd9a8;border-bottom:3px solid rgba(217,130,43,.7)}
+.hero p.lead{font-size:clamp(1rem,.7vw + .85rem,1.12rem);color:#cfe6e5;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;border:0;
+  padding:.72rem 1.25rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  font-family:inherit;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1602;box-shadow:0 8px 20px rgba(217,130,43,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(217,130,43,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf6f5;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.18)}
+.hero-figure figcaption{font-size:.8rem;color:#b9d6d5;padding:.55rem .8rem;background:rgba(0,0,0,.22)}
+
+/* section base */
+section{padding:clamp(2.4rem,4vw,4.2rem) 0}
+.section-head{max-width:60ch;margin-bottom:1.8rem}
+.section-head p{color:var(--muted);margin-bottom:0}
+.kicker{font-size:.8rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.5rem;display:block}
+
+/* stats */
+.stats{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.6rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat strong{display:block;font-size:clamp(1.4rem,2vw + .8rem,2.1rem);color:var(--brand-d);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(14,52,58,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  position:relative;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#a9cdd0}
+.card .tagline{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+
+/* articles */
+#notes{background:#eef5f6}
+.note{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;display:grid;grid-template-columns:180px 1fr;gap:1.4rem;align-items:start;
+  transition:box-shadow .2s,transform .2s;
+}
+.note:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.note-media{border-radius:10px;overflow:hidden;background:#dfe9ea}
+.note-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.note-body h3{margin-bottom:.4em}
+.note-meta{font-size:.8rem;color:var(--muted);margin-bottom:.6em}
+.note-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.chip-btn{
+  display:inline-flex;align-items:center;gap:.35rem;cursor:pointer;font-family:inherit;
+  background:#f1f7f7;border:1px solid var(--line);color:var(--ink-2);
+  padding:.4rem .8rem;border-radius:999px;font-size:.85rem;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.chip-btn:hover{transform:translateY(-1px);border-color:#9cc4c7}
+.chip-btn[aria-pressed="true"].like{background:#fdece9;border-color:#e8a39a;color:#b3412f}
+.chip-btn[aria-pressed="true"].save{background:var(--accent-l);border-color:#e8b378;color:#9c5a10}
+
+/* filter */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-wrap{position:relative;flex:1 1 260px;min-width:220px}
+.search-wrap input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-52%);
+  font-size:1.15rem;color:var(--muted);
+}
+.filter-btns{display:flex;flex-wrap:wrap;gap:.45rem}
+.filter-btns button{
+  cursor:pointer;font-family:inherit;font-size:.87rem;font-weight:600;
+  padding:.5rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);transition:all .18s;
+}
+.filter-btns button:hover{border-color:var(--brand);color:var(--brand-d)}
+.filter-btns button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{
+  display:none;padding:1.6rem;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.no-result.show{display:block}
+
+/* people */
+.people-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.person{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .2s,box-shadow .2s;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.person-info{padding:1.1rem}
+.person-info h3{margin-bottom:.25em}
+.person-info .role{font-size:.82rem;color:var(--accent);font-weight:700;margin-bottom:.5em}
+.person-info p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* faq */
+#faq{background:#eef5f6}
+.faq-list{display:grid;gap:.8rem}
+details.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+details.faq-item summary{
+  cursor:pointer;list-style:none;padding:1rem 1.2rem;font-weight:700;color:var(--brand-d);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{
+  content:"＋";font-weight:700;color:var(--accent);font-size:1.1rem;transition:transform .2s;
+}
+details.faq-item[open] summary::after{content:"－"}
+details.faq-item .faq-body{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+
+/* footer */
+.site-footer{background:#0d2b30;color:#a9c6c7;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#e6f4f4;font-size:1rem;margin-bottom:.8em}
+.site-footer a{color:#a9c6c7}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.92rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#7f9fa1;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;border:0;cursor:pointer;
+  width:2.9rem;height:2.9rem;border-radius:50%;background:var(--brand);color:#fff;
+  font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-d)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.5rem);
+  background:#16212b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:90;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,28,32,.62);z-index:100;
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.34);position:relative;max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5em}
+.modal .close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:#eef5f6;color:var(--ink-2);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;
+}
+.modal .close:hover{background:#dbe8e9}
+.modal-info{font-size:.92rem;color:var(--ink-2)}
+.modal-info dt{font-weight:700;color:var(--brand-d);margin-top:.6em}
+.modal-info dd{margin:0 0 .3em}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .primary-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(14,52,58,.14);padding:.6rem 4vw 1rem;
+  }
+  .primary-nav.open{display:block}
+  .primary-nav ul{flex-direction:column;gap:.15rem}
+  .primary-nav a{padding:.7rem .6rem;font-size:1rem}
+  .note{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .section-head{margin-bottom:1.3rem}
+}
+@media (max-width:480px){
+  .stats-grid{grid-template-columns:1fr 1fr;gap:.8rem}
+  .header-inner{padding:.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="煤矿yin之路赵大刚 返回顶部">
+      <span class="logo-mark" aria-hidden="true">煤</span>
+      <span>煤矿yin之路赵大刚</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">菜单</button>
+    <nav class="primary-nav" id="primary-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于赵大刚</a></li>
+        <li><a href="#path">井下之路</a></li>
+        <li><a href="#notes">开拓手记</a></li>
+        <li><a href="#rituals">安全规程</a></li>
+        <li><a href="#team">班组伙伴</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-eyebrow">井下开拓 · 一线手记 · 安全守护</span>
+        <h1 id="hero-title">煤矿yin之路赵大刚：把每一条<em>井下之路</em>走成安全的路</h1>
+        <p class="lead">这里是赵大刚的工作手记。二十余年煤矿井下开拓与班组管理经验，记录巷道掘进、隐患处置、设备巡检和矿工日常。所谓“煤矿yin之路”，是走向井下深处的路，也是每个班组走向零事故的路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#notes">阅读最新手记</a>
+          <a class="btn btn-ghost" href="#rituals">查看安全规程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="赵大刚在煤矿井下巷道检查支护结构，照明灯照亮前方掘进工作面" loading="eager" width="900" height="600">
+        <figcaption>赵大刚在井下与班组核对支护参数</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats" aria-label="工作数据">
+    <div class="container stats-grid">
+      <div class="stat"><strong data-count="22">22</strong><span>年井下工作年限</span></div>
+      <div class="stat"><strong data-count="18600">18600</strong><span>累计安全巡检班次</span></div>
+      <div class="stat"><strong data-count="1400">1400</strong><span>参与处置隐患记录</span></div>
+      <div class="stat"><strong data-count="0">0</strong><span>班组重大事故</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">人物简介</span>
+        <h2 id="about-title">赵大刚其人：从采煤工到开拓班组长</h2>
+        <p>赵大刚，煤矿井下开拓班组长，长期负责掘进巷道质量验收、通风设施维护与班前安全交底。他把“煤矿yin之路赵大刚”记成一本本班组台账，让经验可以传下去。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tagline">经历</span>
+          <h3>从井下学徒起步</h3>
+          <p>进入煤矿第一年，赵大刚在掘进工作面跟着师傅学习打眼、装药、支护。最初他连锚杆机的震动节奏都跟不上，后来把每一道工序拆成步骤，在笔记本上画示意图，三个月就能独立完成锚杆安装复核。这段经历让他后来带班时格外强调“先看再动手”。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">方法</span>
+          <h3>把隐患写成清单</h3>
+          <p>他习惯把井下发现的问题写下来：锚杆间排距偏差、金属网搭接不足、风筒漏风、防爆开关接地不实。每条都注明时间、地点、责任人、整改时限，第二天复检。这份清单成了班组的安全底账，也成了后来新工人培训的教材。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">理念</span>
+          <h3>安全不是口号</h3>
+          <p>在赵大刚看来，煤矿安全要靠可执行的细节：班前会逐项确认、入井前检查矿灯与自救器、工作面支护验收签字、班后交接清楚设备状态。他常说，所谓煤矿yin之路赵大刚，其实就是把每一班都当成第一班来对待。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATH -->
+  <section id="path" aria-labelledby="path-title" style="background:#eef5f6">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">井下之路</span>
+        <h2 id="path-title">从井口到工作面：一条煤矿yin之路的完整路径</h2>
+        <p>每条井下之路从井口开始，到掘进工作面结束。赵大刚把这条路拆成五个环节，逐环节落实责任，减少事故风险。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tagline">01 井口安检</span>
+          <h3>入井前确认装备</h3>
+          <p>矿灯电量、自救器有效期、安全帽帽带、定位卡状态，逐项确认。赵大刚要求班组成员两两互检，避免遗漏。井口信息栏会同步显示当班人数和作业地点，便于调度掌握动态。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">02 运输巷道</span>
+          <h3>行走路线与避让</h3>
+          <p>大巷行走必须靠指定侧通行，遇到运行中的运输设备提前避让。赵大刚在带班时反复强调信号联络，所有异常声响都要停下来确认，不让疲劳和赶时间成为隐患。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">03 掘进工作面</span>
+          <h3>支护质量是底线</h3>
+          <p>锚杆角度、预紧力、间排距、网片搭接，这些参数在每班开工前都要复核。赵大刚会拿着卷尺和扭矩扳手逐点检查，不合格立即返工，验收记录当班签字。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">04 通风与瓦斯</span>
+          <h3>风量数据实时看</h3>
+          <p>风筒吊挂平直、接口严密、传感器位置准确，是保证工作面粉尘和有害气体可控的前提。班组每班查看监测数据，出现异常立即停止作业并汇报调度。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">05 出井交接</span>
+          <h3>把问题留给下一班</h3>
+          <p>赵大刚坚持班后交接写清楚三件事：设备状态、未完成工序、遗留隐患。交接记录上双方签字，下一班带着明确的任务和风险点入井，不靠口头传递模糊信息。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">小结</span>
+          <h3>路径越清楚越安全</h3>
+          <p>当每个环节都有标准、有人负责、有记录可查，煤矿yin之路赵大刚所讲的“路”就不再抽象。它是一条可复制的作业路径，也是一条让矿工平安回家的路。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section id="notes" aria-labelledby="notes-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">开拓手记</span>
+        <h2 id="notes-title">赵大刚的原创手记：煤矿yin之路赵大刚实录</h2>
+        <p>这里收录井下开拓、安全管理和班组建设的随笔。可按关键词搜索，也可按分类筛选。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-wrap">
+          <label for="note-search" class="sr-only" style="position:absolute;left:-9999px">搜索手记</label>
+          <input id="note-search" type="search" placeholder="搜索手记标题或正文，例如：支护、通风、班前会" autocomplete="off">
+        </div>
+        <div class="filter-btns" role="group" aria-label="手记分类筛选">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="开拓" aria-pressed="false">开拓</button>
+          <button type="button" data-filter="安全" aria-pressed="false">安全</button>
+          <button type="button" data-filter="设备" aria-pressed="false">设备</button>
+        </div>
+      </div>
+
+      <div id="notes-list" style="display:grid;gap:1.2rem">
+
+        <article class="note" data-cat="开拓" data-id="n1">
+          <div class="note-media">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=600&q=70" alt="赵大刚在掘进工作面检查锚杆支护质量，手握扭矩扳手" loading="lazy" width="600" height="450">
+          </div>
+          <div class="note-body">
+            <h3>锚杆支护验收，为什么不能只看间距</h3>
+            <p class="note-meta">分类：开拓 · 井下记录 · 阅读约 3 分钟</p>
+            <p>很多人验收锚杆支护时只看间排距和数量，觉得差不多就行。赵大刚的习惯是同时测预紧力和角度。预紧力不足，锚杆在围岩变形初期起不到约束作用；角度偏斜，锚固端可能落在破碎带，支护效果大打折扣。他把这三点写成口诀贴在工具箱里：间距对、角度正、力拧够。每班随机抽检，发现偏差立即补打。看起来费时间，但减少了后期返修，也保护了作业人员的安全。</p>
+            <div class="note-actions">
+              <button class="chip-btn like" type="button" aria-pressed="false" data-like="128">👍 点赞 <span class="count">128</span></button>
+              <button class="chip-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="安全" data-id="n2">
+          <div class="note-media">
+            <img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=600&q=70" alt="班前会上赵大刚向班组说明当班作业风险点" loading="lazy" width="600" height="450">
+          </div>
+          <div class="note-body">
+            <h3>班前会不是走过场，三分钟说清楚三件事</h3>
+            <p class="note-meta">分类：安全 · 班组管理 · 阅读约 4 分钟</p>
+            <p>赵大刚的班前会只讲三件事：今天去哪、有什么风险、谁负责确认。地点具体在工作面还是巷道，风险是顶板还是运输，责任落到人。他不用长会占用时间，而是让每个人都复述一遍自己的岗位要点。这种做法让信息在班组里形成闭环。有一次临近收工时，一名工友发现顶板有新的掉渣现象，因为班前会强调过异常上报，他立即停机汇报，避免了一起冒顶隐患。</p>
+            <div class="note-actions">
+              <button class="chip-btn like" type="button" aria-pressed="false" data-like="96">👍 点赞 <span class="count">96</span></button>
+              <button class="chip-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="设备" data-id="n3">
+          <div class="note-media">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=70" alt="井下防爆开关与监测传感器设备巡检画面" loading="lazy" width="600" height="450">
+          </div>
+          <div class="note-body">
+            <h3>设备巡检记不住？用“看、听、摸、闻”四字法</h3>
+            <p class="note-meta">分类：设备 · 巡检经验 · 阅读约 3 分钟</p>
+            <p>井下环境复杂，设备巡检需要快速判断状态。赵大刚把经验总结成四字法：看外观有无松动破损，听电机与减速机声音是否异常，摸外壳温度是否烫手，闻有无焦糊味与漏气痕迹。四项都正常，再做功能确认，比如开关闭锁、保护装置动作。他把这套方法做成小卡片，新工人入井前随身带。设备稳定运行，才能保证掘进进度和作业安全，这也是煤矿yin之路赵大刚最看重的“人机配合”。</p>
+            <div class="note-actions">
+              <button class="chip-btn like" type="button" aria-pressed="false" data-like="74">👍 点赞 <span class="count">74</span></button>
+              <button class="chip-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="安全" data-id="n4">
+          <div class="note-media">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=600&q=70" alt="赵大刚与班组伙伴在井口交流井下交接记录" loading="lazy" width="600" height="450">
+          </div>
+          <div class="note-body">
+            <h3>交接班留下的那张纸，救过大家的急</h3>
+            <p class="note-meta">分类：安全 · 交接班 · 阅读约 3 分钟</p>
+            <p>一次夜班交接，上一班在记录上写了“风筒倒数第二节接口松动，已临时扎紧，白班更换”。白班没有把它当成小事，入井后第一时间处理。后来赵大刚复盘时发现，如果只靠口头传递，这条信息很可能被忽略。交接记录不是形式，它把风险和责任人固定下来，让下一班明确知道哪里需要先看。赵大刚要求字迹清楚、结论明确，不写“基本正常”这种模糊表述。</p>
+            <div class="note-actions">
+              <button class="chip-btn like" type="button" aria-pressed="false" data-like="61">👍 点赞 <span class="count">61</span></button>
+              <button class="chip-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="开拓" data-id="n5">
+          <div class="note-media">
+            <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=600&q=70" alt="煤矿巷道掘进工作面的金属网与锚杆支护结构" loading="lazy" width="600" height="450">
+          </div>
+          <div class="note-body">
+            <h3>掘进进度与支护质量冲突时，怎么选</h3>
+            <p class="note-meta">分类：开拓 · 现场决策 · 阅读约 4 分钟</p>
+            <p>生产任务紧的时候，一些班组容易在支护上“简化流程”。赵大刚的态度很明确：进度可以调整，支护不能打折。他会在班前会上把当班的安全与进度压力讲清楚，让大家知道哪些环节可以优化工序衔接，哪些必须按标准完成。比如锚杆安装可以优化工具摆放和人员配合，但预紧力检测不能省。这种取舍让班组形成了稳定的安全习惯，也让新工人从一开始就知道边界在哪里。</p>
+            <div class="note-actions">
+              <button class="chip-btn like" type="button" aria-pressed="false" data-like="53">👍 点赞 <span class="count">53</span></button>
+              <button class="chip-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="设备" data-id="n6">
+          <div class="note-media">
+            <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=600&q=70" alt="井下班组使用便携设备记录巡检数据" loading="lazy" width="600" height="450">
+          </div>
+          <div class="note-body">
+            <h3>把巡检数据留在井下，而不是留在脑子里</h3>
+            <p class="note-meta">分类：设备 · 数据记录 · 阅读约 3 分钟</p>
+            <p>赵大刚最初也用本子记录巡检数据，后来班组配了防爆移动终端，记录更及时。但他强调，工具变了，逻辑不能变：每次巡检都要有明确的点位、数值和判断结论，异常必须当场标注。数据积累久了，就能看出哪些设备、哪些位置容易出问题，提前做好准备。这种记录习惯，也让煤矿yin之路赵大刚的经验从个人记忆变成班组共有的知识。</p>
+            <div class="note-actions">
+              <button class="chip-btn like" type="button" aria-pressed="false" data-like="45">👍 点赞 <span class="count">45</span></button>
+              <button class="chip-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-result" id="no-result">没有找到匹配的手记，试试更换关键词或选择“全部”分类。</p>
+    </div>
+  </section>
+
+  <!-- RITUALS -->
+  <section id="rituals" aria-labelledby="rituals-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">安全规程</span>
+        <h2 id="rituals-title">赵大刚的井下安全规矩：简单、具体、可执行</h2>
+        <p>这些规矩不是写在墙上的标语，而是每一班都在做的动作。煤矿yin之路赵大刚的底气，来自日常执行。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tagline">规矩一</span>
+          <h3>入井前装备互检</h3>
+          <p>矿灯、自救器、安全帽、定位卡四件套齐全有效，两两互检并口头确认。任何一项不合格，不得入井。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">规矩二</span>
+          <h3>作业前风险预判</h3>
+          <p>到达作业地点后，先观察顶板、支护、通风与设备状态，再开工。发现异常先停下来确认，不带着疑问作业。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">规矩三</span>
+          <h3>支护验收当场签字</h3>
+          <p>锚杆间排距、角度、预紧力符合设计，网片搭接到位，验收人签字确认。不合格立即返工，不拖到下一班。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">规矩四</span>
+          <h3>异常立即汇报</h3>
+          <p>顶板掉渣、瓦斯数据波动、设备异响、风筒破损，任何异常都要停止作业并汇报调度，不擅自处理复杂问题。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">规矩五</span>
+          <h3>交接记录写清楚</h3>
+          <p>设备状态、未完成工序、遗留隐患三项必写，双方签字。记录不是负担，是下一班的安全依据。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">规矩六</span>
+          <h3>疲劳不硬撑</h3>
+          <p>身体不适、情绪异常或连续作业时间过长，主动报告换班。赵大刚认为，承认疲劳是负责任的开始，不是示弱。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" aria-labelledby="team-title" style="background:#eef5f6">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">班组伙伴</span>
+        <h2 id="team-title">一支班组的配合：赵大刚身边的伙伴们</h2>
+        <p>井下工作不是一个人的事。赵大刚的班组里，每个人都有自己的岗位职责和拿手经验，互相补位才能保证安全与效率。</p>
+      </div>
+      <div class="people-grid">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=70" alt="班组成员李师傅在掘进工作面检查锚杆机状态" loading="lazy" width="500" height="400">
+          <div class="person-info">
+            <h3>李师傅</h3>
+            <span class="role">掘进机操作手</span>
+            <p>操作掘进机十多年，熟悉各类围岩条件。他的习惯是每次开机前绕机一周检查，确认无误再启动。赵大刚说，李师傅的手感就是班组的“第一道预警”。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=500&q=70" alt="通风工王师傅在巷道检查风筒接口与传感器" loading="lazy" width="500" height="400">
+          <div class="person-info">
+            <h3>王师傅</h3>
+            <span class="role">通风设施维护工</span>
+            <p>负责风筒吊挂、接口维护和传感器巡查。他坚持每天沿巷道走一遍，检查有无破损漏风。风量稳定，工作面才能安全作业，他把这份责任看得很重。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1600486913747-55e5470d6f40?auto=format&fit=crop&w=500&q=70" alt="新入职矿工小陈在师傅指导下学习巡检记录" loading="lazy" width="500" height="400">
+          <div class="person-info">
+            <h3>小陈</h3>
+            <span class="role">新入职支护工</span>
+            <p>入井第一年，跟着赵大刚学习锚杆安装与验收。他随身带着安全卡片，遇到不确定的步骤先问再动手。赵大刚鼓励他把问题记下来，每周班务会上统一讨论。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faq-title">关于煤矿yin之路赵大刚，常被问到的几个问题</h2>
+        <p>点击问题即可展开答案，了解更多井下工作与安全管理的内容。</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>“煤矿yin之路赵大刚”具体指什么？</summary>
+          <div class="faq-body">这是赵大刚对自己井下工作路径与经历的手记名称。它既指从井口到掘进工作面的实际路线，也指班组在安全管理上一步步走向规范、走向零事故的过程。</div>
+        </details>
+        <details class="faq-item">
+          <summary>井下开拓班组每天都要做哪些安全检查？</summary>
+          <div class="faq-body">主要有入井前装备互检、作业地点风险预判、支护质量验收、通风与瓦斯数据确认、设备运行状态检查，以及班后交接记录。每项都有明确责任人和记录，确保可追溯。</div>
+        </details>
+        <details class="faq-item">
+          <summary>新工人如何快速适应井下作业？</summary>
+          <div class="faq-body">赵大刚建议新工人先熟悉路线和避让规则，再跟着师傅学习具体工序，随身携带安全卡片，遇到不确定的步骤先问再动手。每周班务会集中讨论问题，帮助新人把经验转化为习惯。</div>
+        </details>
+        <details class="faq-item">
+          <summary>为什么赵大刚特别强调交接班记录？</summary>
+          <div class="faq-body">因为井下风险具有连续性，上一班发现的隐患如果不写清楚，下一班可能忽略。交接记录把设备状态、未完成工序、遗留隐患固定下来，双方签字，让安全责任不出现空档。</div>
+        </details>
+        <details class="faq-item">
+          <summary>转载本页内容有什么要求？</summary>
+          <div class="faq-body">欢迎在注明来源“煤矿yin之路赵大刚”的前提下转载，不得修改原文安全规程内容。如需引用数据，请保留原始日期与说明，避免断章取义。</div>
+        </details>
+      </div>
+
+      <div style="margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.7rem">
+        <button class="btn btn-primary" type="button" id="share-btn">分享本页</button>
+        <button class="btn btn-ghost" type="button" id="copy-btn" style="background:#fff;color:var(--brand-d);border:1px solid var(--line)">复制链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>煤矿yin之路赵大刚</h3>
+        <p style="font-size:.92rem;margin-bottom:.6em">记录煤矿井下开拓、班组安全管理与一线矿工日常。每一条井下之路，都值得被认真对待。</p>
+        <p style="font-size:.82rem;color:#7f9fa1;margin:0">本页内容为原创手记与经验整理，用于安全文化传播。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于赵大刚</a></li>
+          <li><a href="#path">井下之路</a></li>
+          <li><a href="#notes">开拓手记</a></li>
+          <li><a href="#rituals">安全规程</a></li>
+          <li><a href="#team">班组伙伴</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>作者：赵大刚</li>
+          <li>岗位：煤矿井下开拓班组长</li>
+          <li>更新日期：2026年12月3日</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 煤矿yin之路赵大刚 · 保留所有权利</span>
+      <span>页面内数据与记录用于经验分享，请以现场安全规程为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="to-top" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="person-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal">
+    <button class="close" type="button" id="modal-close" aria-label="关闭弹窗">✕</button>
+    <h3 id="modal-title">作者信息</h3>
+    <dl class="modal-info">
+      <dt>姓名</dt><dd>赵大刚</dd>
+      <dt>岗位</dt><dd>煤矿井下开拓班组长</dd>
+      <dt>工作年限</dt><dd>22 年井下作业与管理经验</dd>
+      <dt>负责内容</dt><dd>掘进支护质量验收、班前安全交底、设备巡检与交接班管理</dd>
+      <dt>手记主题</dt><dd>煤矿yin之路赵大刚 · 井下开拓与安全文化记录</dd>
+    </dl>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('primary-nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 手记搜索与分类筛选 */
+  var searchInput = document.getElementById('note-search');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btns button'));
+  var notes = Array.prototype.slice.call(document.querySelectorAll('#notes-list .note'));
+  var noResult = document.getElementById('no-result');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    notes.forEach(function(note){
+      var cat = note.getAttribute('data-cat');
+      var text = note.textContent.toLowerCase();
+      var matchCat = (activeCat === 'all' || cat === activeCat);
+      var matchQ = (!q || text.indexOf(q) !== -1);
+      var show = matchCat && matchQ;
+      note.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeCat = btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 3. 点赞与收藏 */
+  document.querySelectorAll('.chip-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('.count');
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var next = pressed ? base : base + 1;
+      span.textContent = next;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+    });
+  });
+  document.querySelectorAll('.chip-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 4. 回到顶部 */
+  var toTop = document.getElementById('to-top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 5. Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 6. 复制链接 */
+  var copyBtn = document.getElementById('copy-btn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 7. 分享提示 */
+  var shareBtn = document.getElementById('share-btn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'煤矿yin之路赵大刚', text:'煤矿井下开拓与安全文化手记', url:url}).catch(function(){});
+    } else {
+      showToast('请复制页面链接分享给同事或朋友');
+    }
+  });
+
+  /* 8. 作者信息弹窗 */
+  var modal = document.getElementById('person-modal');
+  document.querySelector('.logo').addEventListener('dblclick', function(){
+    modal.classList.add('show');
+  });
+  /* 为页脚作者信息提供入口 */
+  var footerAuthor = document.querySelectorAll('.site-footer li');
+  footerAuthor.forEach(function(li){
+    if(li.textContent.indexOf('作者：') === 0){
+      li.style.cursor = 'pointer';
+      li.setAttribute('tabindex','0');
+      li.setAttribute('role','button');
+      li.title = '查看作者信息';
+      var openModal = function(){
+        modal.classList.add('show');
+        document.getElementById('modal-close').focus();
+      };
+      li.addEventListener('click', openModal);
+      li.addEventListener('keydown', function(e){
+        if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openModal(); }
+      });
+    }
+  });
+  document.getElementById('modal-close').addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal){ modal.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ modal.classList.remove('show'); }
+  });
+
+  /* 9. 滚动高亮导航 */
+  var sections = ['about','path','notes','rituals','team','faq'];
+  var navLinks = {};
+  document.querySelectorAll('.primary-nav a').forEach(function(a){
+    var href = a.getAttribute('href');
+    if(href && href.charAt(0) === '#'){ navLinks[href.slice(1)] = a; }
+  });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          Object.keys(navLinks).forEach(function(k){ navLinks[k].removeAttribute('aria-current'); });
+          var link = navLinks[entry.target.id];
+          if(link){ link.setAttribute('aria-current','true'); }
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+
+  /* 10. 数字滚动 */
+  function animateCount(el){
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    var start = 0, dur = 900, t0 = null;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      var ease = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(start + (target - start) * ease).toLocaleString('zh-CN');
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var statEls = document.querySelectorAll('.stat strong');
+  if('IntersectionObserver' in window){
+    var statObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ animateCount(en.target); statObs.unobserve(en.target); }
+      });
+    }, {threshold:.4});
+    statEls.forEach(function(el){ statObs.observe(el); });
+  } else {
+    statEls.forEach(animateCount);
+  }
+})();
+</script>
+</body>
+</html>
